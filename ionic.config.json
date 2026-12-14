@@ -1,0 +1,7 @@
+{
+  "name": "credit-score-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
