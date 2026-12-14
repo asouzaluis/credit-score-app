@@ -1,0 +1,22 @@
+.home-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-card {
+  --background: #1e293b;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.features-grid ion-card {
+  --background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+}

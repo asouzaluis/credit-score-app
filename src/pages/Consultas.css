@@ -1,0 +1,50 @@
+.consultas-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.consulta-card {
+  --background: #1e293b;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border-left: 5px solid #3b82f6;
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.status-badge {
+  font-size: 0.9rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 8px;
+  background: #0f172a;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.details-grid p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}

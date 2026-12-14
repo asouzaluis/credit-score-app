@@ -1,0 +1,13 @@
+.avaliar-container {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.avaliar-container ion-card {
+  --background: #1e293b;
+  border-radius: 12px;
+}
+
+.button-group {
+  margin-top: 20px;
+}
